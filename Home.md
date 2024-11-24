@@ -22,3 +22,7 @@ Print(Notes) currently does or will soon support the following platforms:
 **Windows**
 
 **Linux**
+
+# Formatting
+
+Check out [Markdown Syntax](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax) page for what formatting the app supports.
