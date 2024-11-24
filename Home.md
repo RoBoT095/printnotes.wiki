@@ -1,0 +1,24 @@
+**This Wiki is a work in progress**
+
+**Contents:**
+1. [What Is Print(Notes)?](#what-is-printnotes)
+2. [Supported Devices](#supported-devices)
+
+---
+
+# What Is Print(Notes)?
+
+It is a note-taking app made with the inspiration for the layout from [Google Keep](https://www.google.com/keep) and with some of the functionality from [Obsidian](https://obsidian.md) with the goal of being an open source alternative that comes with cross-platform support, all built using [Flutter](https://flutter.dev).
+
+# Supported Devices
+Print(Notes) currently does or will soon support the following platforms:
+
+**Android**
+
+**iOS**
+
+**macOS**
+
+**Windows**
+
+**Linux**
