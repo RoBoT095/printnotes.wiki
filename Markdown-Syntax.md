@@ -4,8 +4,6 @@ This is a guide for what Markdown and HTML syntax the app currently supports.
 
 ## Headings
 
-<details>
-
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `# Heading 1` | `<h1>Heading 1</h1>` | <h1>Heading 1</h1> |
@@ -13,11 +11,7 @@ This is a guide for what Markdown and HTML syntax the app currently supports.
 | `# Heading 3` | `<h3>Heading 3</h3>` | <h3>Heading 3</h3> |
 | `# Heading 4` | `<h4>Heading 4</h4>` | <h4>Heading 4</h4> |
 
-</details>
-
 ## Emphasis
-
-<details>
 
 ### Bold
 
@@ -45,24 +39,29 @@ This is a guide for what Markdown and HTML syntax the app currently supports.
 | - | - |
 | `How to ~~Strikethrough~~` | How to <s>Strikethrough</s> |
 
-</details>
-
 ## Blockquotes
 
-<details>
-
 ### Single Quote
+Text:
 
 `> Peter Piper picked a peck of pickled peppers`
+
+Rendering:
+
 > Peter Piper picked a peck of pickled peppers
 
 ### Multiline Quotes
+
+Text:
 
 ```
 > Peter Piper picked a peck of pickled peppers`
 >
 > A peck of pickled peppers Peter Piper picked.`
 ```
+
+Rendering:
+
 > Peter Piper picked a peck of pickled peppers
 >
 > A peck of pickled peppers Peter Piper picked.
@@ -75,30 +74,35 @@ Use `<br/>` to force break quote to the next line
 > Peter Piper picked a peck of pickled peppers<br/>
 > A peck of pickled peppers Peter Piper picked.
 
+Otherwise, it would look like this:
+> Peter Piper picked a peck of pickled peppers
+> A peck of pickled peppers Peter Piper picked.
+
 ### Nested Quotes
 
-```
-> Peter Piper picked a peck of pickled peppers
->
-> A peck of pickled peppers Peter Piper picked.
->
-> If Peter Piper picked a peck of pickled peppers,
->
->> Where's the peck of pickled peppers that Peter Piper picked?
-```
-> Peter Piper picked a peck of pickled peppers
->
-> A peck of pickled peppers Peter Piper picked.
->
-> If Peter Piper picked a peck of pickled peppers,
->
->> Where's the peck of pickled peppers that Peter Piper picked?
+Text:
 
-</details>
+```
+> Peter Piper picked a peck of pickled peppers
+>
+> A peck of pickled peppers Peter Piper picked.
+>
+> If Peter Piper picked a peck of pickled peppers,
+>
+>> Where's the peck of pickled peppers that Peter Piper picked?
+```
+
+Rendering:
+
+> Peter Piper picked a peck of pickled peppers
+>
+> A peck of pickled peppers Peter Piper picked.
+>
+> If Peter Piper picked a peck of pickled peppers,
+>
+>> Where's the peck of pickled peppers that Peter Piper picked?
 
 ## Lists
-
-<details>
 
 ### Unordered List
 
@@ -115,33 +119,38 @@ Use `<br/>` to force break quote to the next line
 | `1. First item`<br/>`2. Second item` | `<ol>`<br/>` <li>First item</li>`<br/>` <li>Second item</li>`<br/>`</ol>` | <ol><li>First item</li><li>Second item</li></ol> |
 | `1. First item`<br/>` 1. Indented item`<br/>`2. Second item` | `<ol>`<br/>` <li>First item</li>`<br/>` <ol>`<br/>`  <li>Indented item</li>`<br/>` </ol>`<br/>` <li>Second item</li>`<br/>`</ol>` | <ol><li>First item</li><ol><li>Indented item</li></ol><li>Second item</li></ol> |
 
-</details>
+## Checkboxes
+
+For an unchecked checkbox, use `- [ ] Unchecked`:
+- [ ] Unchecked
+
+For checked checkboxes, use `- [x] Checked`:
+- [x] Checked
 
 ## Code and Code Blocks
 
-<details>
-
 You can use single backticks (\`) on either \`side\` to wrap `code` or you can use three to make code blocks
+> Add coding language in front of the three backticks for code syntax styles.
 
-\```<br/>
+Text:
+
+\```Dart<br/>
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {<br/>
 }<br/>
 \```
 
-```
+Rendering:
+
+```Dart
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
 }
 ```
 
-</details>
-
 ## Horizontal Rule
-
-<details>
 
 To create a horizontal rule, use either three asterisks (\***), dashes (\---), or underscores (\___) with empty lines above and below for better compatibility
 
@@ -149,43 +158,25 @@ Looks like this:
 
 ***
 
-</details>
-
 ## Links
-
-<details>
 
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `[GitHub Link](https://github.com/)` | `<a href="https://github.com/">GitHub Link</a>` | <a href="https://github.com/">GitHub Link</a> |
 
-</details>
-
 ## Images
-
-<details>
 
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `![Nature](https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg)` | `<img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" />` | <img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" /> |
 
-</details>
-
 ## Tags
-
-<details>
 
 You can remove the space between the pound sign (\#) and the title, so instead of a header for a tag<br/>
 Looks like this:<br/>
 \#Tag = <mark>#Tag</mark>
 > Note: the background color will match primary color of the theme you selected in app instead of yellow
 
-</details>
-
 ## Escaping Syntax Characters
 
-<details>
-
 You can escape formatting syntax by using a backslash (\\) like \\` or \\> or \\#
-
-</details>
