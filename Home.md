@@ -3,6 +3,7 @@
 **Contents:**
 1. [What Is Print(Notes)?](#what-is-printnotes)
 2. [Supported Devices](#supported-devices)
+3. [Formatting Notes](#formatting-notes)
 
 ---
 
@@ -23,6 +24,6 @@ Print(Notes) currently does or will soon support the following platforms:
 
 **Linux**
 
-# Formatting
+# Formatting Notes
 
 Check out [Markdown Syntax](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax) page for what formatting the app supports.
