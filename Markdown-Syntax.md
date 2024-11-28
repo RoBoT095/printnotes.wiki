@@ -121,10 +121,10 @@ Rendering:
 
 ## Checkboxes
 
-For an unchecked checkbox, use `- [ ] Unchecked`:
+For an unchecked checkbox, use `- [ ]` Unchecked:
 - [ ] Unchecked
 
-For checked checkboxes, use `- [x] Checked`:
+For checked checkboxes, use `- [x]` Checked:
 - [x] Checked
 
 ## Code and Code Blocks
