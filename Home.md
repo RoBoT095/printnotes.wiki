@@ -14,15 +14,15 @@ It is a note-taking app made with the inspiration for the layout from [Google Ke
 # Supported Devices
 Print(Notes) currently does or will soon support the following platforms:
 
-**Android** - [latest releases](https://github.com/RoBoT095/printnotes/releases/tag/v0.9.11)
+**Android** - [latest releases](https://github.com/RoBoT095/printnotes/releases)
 
-**iOS**
+**iOS** - [Apple App Store](https://apps.apple.com/us/app/print-notes/id6740996365)
 
-**macOS**
+**macOS** - `coming later`
 
-**Windows**
+**Windows** - `coming later`
 
-**Linux** - [latest releases](https://github.com/RoBoT095/printnotes/releases/tag/v0.9.11)
+**Linux** - [latest releases](https://github.com/RoBoT095/printnotes/releases)
 
 # Formatting Notes
 
