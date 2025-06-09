@@ -27,3 +27,7 @@ Print(Notes) currently does or will soon support the following platforms:
 # Formatting Notes
 
 Check out [Markdown Syntax](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax) page for what formatting the app supports.
+
+# Added Metadata to Individual Notes
+
+[Frontmatter Syntax](https://github.com/RoBoT095/printnotes/wiki/Frontmatter-Syntax) has all the supported tags and how to use them to further customize your notes
