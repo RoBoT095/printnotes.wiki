@@ -166,9 +166,20 @@ Looks like this:
 
 ## Images
 
+### From Web
+
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `![Nature](https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg)` | `<img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" />` | <img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" /> |
+
+### Local
+For local images that exist in the main folder used by app, either only include name of the file or **full** path, ex:
+```markdown
+![](localImg.png)
+or
+![](/storage/1C10-3618/Documents/Notes/IMGs/localImg.png)
+```
+Do not use partial path like `![](IMGs/localImg.png)` as that will not work!
 
 ## Tags
 
