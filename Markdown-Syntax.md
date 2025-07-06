@@ -7,9 +7,9 @@ This is a guide for what Markdown and HTML syntax the app currently supports.
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `# Heading 1` | `<h1>Heading 1</h1>` | <h1>Heading 1</h1> |
-| `# Heading 2` | `<h2>Heading 2</h2>` | <h2>Heading 2</h2> |
-| `# Heading 3` | `<h3>Heading 3</h3>` | <h3>Heading 3</h3> |
-| `# Heading 4` | `<h4>Heading 4</h4>` | <h4>Heading 4</h4> |
+| `## Heading 2` | `<h2>Heading 2</h2>` | <h2>Heading 2</h2> |
+| `### Heading 3` | `<h3>Heading 3</h3>` | <h3>Heading 3</h3> |
+| `#### Heading 4` | `<h4>Heading 4</h4>` | <h4>Heading 4</h4> |
 
 ## Emphasis
 
@@ -121,16 +121,16 @@ Rendering:
 
 ## Checkboxes
 
-For an unchecked checkbox, use `- [ ]` Unchecked:
+For an unchecked checkbox, use `- [ ]`:
 - [ ] Unchecked
 
-For checked checkboxes, use `- [x]` Checked:
+For checked checkboxes, use `- [x]`:
 - [x] Checked
 
 ## Code and Code Blocks
 
 You can use single backticks (\`) on either \`side\` to wrap `code` or you can use three to make code blocks
-> Add coding language in front of the three backticks for code syntax styles.
+> Add coding language in front of the first three backticks for code syntax styles.
 
 Text:
 
@@ -160,9 +160,14 @@ Looks like this:
 
 ## Links
 
+### Web link
 | Markdown | HTML | Rendered Output |
 | - | - | - |
 | `[GitHub Link](https://github.com/)` | `<a href="https://github.com/">GitHub Link</a>` | <a href="https://github.com/">GitHub Link</a> |
+
+### WikiLinks
+
+To link to other files in your main folder, you can do `[[name of file]]` that will take you to said file, be it a markdown file, image, or pdf. You can also add custom names to it like this `[[name of file|new name]]` which will show up as [new name](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax#wikilinks).
 
 ## Images
 
@@ -173,13 +178,14 @@ Looks like this:
 | `![Nature](https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg)` | `<img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" />` | <img src="https://live.staticflickr.com/689/20815840526_ce0c35ce7d_b.jpg" alt="Nature" /> |
 
 ### Local
-For local images that exist in the main folder used by app, either only include name of the file or **full** path, ex:
+For local images that exist in the main folder used by app, you can use just the name of the file, full path, or relative path ex:
 ```markdown
 ![](localImg.png)
 or
 ![](/storage/1C10-3618/Documents/Notes/IMGs/localImg.png)
+or
+![](IMGs/localImg.png)
 ```
-Do not use partial path like `![](IMGs/localImg.png)` as that will not work!
 
 ## Tags
 
