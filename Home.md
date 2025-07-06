@@ -4,6 +4,7 @@
 1. [What Is Print(Notes)?](#what-is-printnotes)
 2. [Supported Devices](#supported-devices)
 3. [Formatting Notes](#formatting-notes)
+4. [Adding Metadata to Individual Notes](#adding-metadata-to-individual-notes)
 
 ---
 
@@ -28,6 +29,6 @@ Print(Notes) currently does or will soon support the following platforms:
 
 Check out [Markdown Syntax](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax) page for what formatting the app supports.
 
-# Added Metadata to Individual Notes
+# Adding Metadata to Individual Notes
 
-[Frontmatter Syntax](https://github.com/RoBoT095/printnotes/wiki/Frontmatter-Syntax) has all the supported tags and how to use them to further customize your notes
+[Frontmatter Syntax](https://github.com/RoBoT095/printnotes/wiki/Frontmatter-Syntax) has all the supported tags and how to use them to further customize your notes.
