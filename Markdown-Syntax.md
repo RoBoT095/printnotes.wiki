@@ -167,7 +167,7 @@ Looks like this:
 
 ### WikiLinks
 
-To link to other files in your main folder, you can do `[[name of file]]` that will take you to said file, be it a markdown file, image, or pdf. You can also add custom names to it like this `[[name of file|new name]]` which will show up as [new name](https://github.com/RoBoT095/printnotes/wiki/Markdown-Syntax#wikilinks).
+To link to other files in your main folder, you can do `[[file.md]]` that will take you to said file, you can also use full `[[/storage/emulated/Documents/Notes/file.md]]` or relative path `[[Notes/file.md]]` as well, be it a markdown file, image, or pdf. You can also add custom names to it like this `[[file.md|My Notes]]` which will show up as [My Notes](#wikilinks).
 
 ## Images
 
