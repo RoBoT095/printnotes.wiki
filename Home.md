@@ -32,3 +32,7 @@ Check out [Markdown Syntax](https://github.com/RoBoT095/printnotes/wiki/Markdown
 # Adding Metadata to Individual Notes
 
 [Frontmatter Syntax](https://github.com/RoBoT095/printnotes/wiki/Frontmatter-Syntax) has all the supported tags and how to use them to further customize your notes.
+
+# About Sketchpad
+
+The sketchpad reads and writes data as JSON, but it is translated into BSON (binary version of JSON) to avoid making json files always default to sketchpad instead of text editor as `.bson` is a much more of an obscure file extension.
