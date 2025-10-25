@@ -189,10 +189,21 @@ or
 
 ## Tags
 
+Tags will only work if they are first on a new line
+
 You can remove the space between the pound sign (\#) and the title, so instead of a header for a tag<br/>
 Looks like this:<br/>
 \#Tag = <mark>#Tag</mark>
 > Note: the background color will match primary color of the theme you selected in app instead of yellow
+
+## Superscript and Subscript
+
+To have characters appear higher (superscript) or lower (subscript), you can do it like this:
+
+| Markdown | Rendered Output |
+| - | - |
+| `X^2^` | X<sup>2</sup> |
+| `H~2~O` | H<sub>2</sub>O |
 
 ## Escaping Syntax Characters
 
